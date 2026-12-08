@@ -127,10 +127,9 @@ pub fn import_csv<T: DeserializeOwned>(
             Err(error) => (RowErrorKind::InvalidRecord, error.position().cloned()),
         };
 
-        let line = position.as_ref().map_or_else(
-            || reader.position().line(),
-            csv::Position::line,
-        );
+        let line = position
+            .as_ref()
+            .map_or_else(|| reader.position().line(), csv::Position::line);
         report.errors.push(RowError { row, line, kind });
     }
 }
