@@ -1,6 +1,6 @@
 [package]
 name = "laravel-csv-import"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
 license = "MIT"
 description = "Bounded typed CSV imports with row-level errors for Laravel Rust"

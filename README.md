@@ -9,7 +9,7 @@ its diagnostics.
 
 ```toml
 [dependencies]
-laravel-csv-import = { git = "https://github.com/byteminus/laravel-csv-import.git", tag = "v0.1.0" }
+laravel-csv-import = { git = "https://github.com/byteminus/laravel-csv-import.git", tag = "v1.0.0" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 ```
@@ -73,3 +73,6 @@ cargo test --all-targets
 ```
 
 [MIT license](LICENSE). Independent community package.
+
+
+See the package documentation for Laravel Rust integration. This release documents compatibility with the Laravel Rust 0.2 API.
